@@ -9,4 +9,6 @@ Throughout my career, I’ve participated in architecture design, development, t
 
 🌍 I can speak Spanish, Italian, and English.
 
-If you want to contact me you can reach me in [LinkedIn](https://www.linkedin.com/in/estefano-bruno/) or in my personal email at [fanobruno@gmail.com](mailto:fanobruno@gmail.com).
+📫 If you want to contact me you can reach me in [LinkedIn](https://www.linkedin.com/in/estefano-bruno/) or in my personal email at [fanobruno@gmail.com](mailto:fanobruno@gmail.com).
+
+⚡ Note: I lost access to my [previous GitHub account](https://github.com/FanoBruno), which is still open, so you may also find some of my older work there.
