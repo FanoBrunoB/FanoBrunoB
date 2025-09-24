@@ -2,12 +2,11 @@
 
 # Hi 👋, I´m Estefano Bruno, welcome to my GitHub.
 
-I´m a Software Developer. I have worked in several projects participating on architecture designs, development, testing and code reviews. As a developer I´m always looking for new things to learn and grow as a professional.
+I’m a Software Developer at The LEGO Group and a Software Engineering student at VIA University College.
+Previously, I worked as a Software Developer at Teravision Technologies, where I gained hands-on experience in real-world projects.
 
-I used to work for Teravision Technologies and I'm currently working for The Lego Group. 
+Throughout my career, I’ve participated in architecture design, development, testing, and code reviews. As a developer, I’m always eager to learn new technologies and continue growing as a professional.
 
-In the minwhile I'm pursuing a career as a Software Engineer at Via University College.
+🌍 I can speak Spanish, Italian, and English.
 
-I can speak Spanish, Italian or English. 
-
-If you want to contact me you can reach me in Linkedin https://www.linkedin.com/in/estefano-bruno/ or in my personal email at fanobruno@gmail.com .
+If you want to contact me you can reach me in [LinkedIn](https://www.linkedin.com/in/estefano-bruno/) or in my personal email at [fanobruno@gmail.com](mailto:fanobruno@gmail.com).
